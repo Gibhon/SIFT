@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sift"
+version = "0.1.0"
+description = "sifts a file and reports on the valid and rejected data"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+sift = "sift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
