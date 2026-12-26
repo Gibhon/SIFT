@@ -24,6 +24,8 @@ def read_jsonl(jsonl_path:Path):
         with open(jsonl_path, "r", encoding="utf-8") as jsonl_file:
             for line in jsonl_file:
                 yield line
+    else:
+        raise FileNotFoundError(f"Jsonl File Not Found: {jsonl_path}")
 
 
 
