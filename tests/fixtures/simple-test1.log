@@ -1,45 +1,28 @@
-2026-12-21T14:02:11.104Z [INFO] auth-service: session created user_id=4812 ip=198.51.100.24 latency_ms=14
-2026-12-21T14:02:11.882Z [INFO] api-gateway: GET /v1/projects status=200 duration_ms=39
-2026-12-21T14:02:12.419Z [WARN] billing-worker: retry scheduled invoice_id=INV-9041 attempt=2
-2026-12-21T14:02:13.005Z [INFO] auth-service: token refreshed user_id=3190 ip=203.0.113.88 latency_ms=9
-2026-12-21T14:02:13.612Z [ERROR] payment-sync: gateway timeout charge_id=ch_7721a retryable=true
-2026-12-21T14:02:14.120Z [INFO] api-gateway: POST /v1/exports status=202 duration_ms=112
-2026-12-21T14:02:14.901Z [INFO] search-indexer: batch indexed count=250 shard=s03 took_ms=64
-2026-12-21T14:02:15.330Z [WARN] api-gateway: slow upstream response route=/v1/reports duration_ms=1840
-2026-12-21T14:02:15.774Z [INFO] auth-service: session created user_id=5029 ip=198.51.100.71 latency_ms=18
-Dec 21 14:02:16 worker-02 kernel: clock skew detected delta_ms=410
-2026-12-21T14:02:16.519Z [INFO] notification-dispatcher: email queued template=weekly_digest user_id=1044
-2026-12-21T14:02:17.008Z [ERROR] billing-worker: failed to charge invoice_id=INV-9042 code=card_declined
-2026-12-21T14:02:17.440Z [INFO] api-gateway: GET /v1/health status=200 duration_ms=2
-2026-12-21T14:02:18.012Z [INFO] search-indexer: batch indexed count=180 shard=s01 took_ms=48
-2026-12-21T14:02:18.695Z [WARN] auth-service: repeated login failures user_id= window=5m count=6
-2026-12-21T14:02:19.110Z [INFO] api-gateway: GET /v1/projects/881 status=200 duration_ms=53
-2026-12-21T14:02:19.832Z [ERROR] export-runner: parquet write failed job_id=exp_5512 reason=disk_quota_exceeded
-2026-12-21T14:02:20.204Z [INFO] billing-worker: invoice settled invoice_id=INV-9039 amount_cents=4900
-2026-12-21T14:02:20.950Z [INFO] api-gateway: DELETE /v1/tokens/tk_991 status=204 duration_ms=21
-2026-12-21T14:02:21.418Z [WARN] search-indexer: shard compaction delayed shard=s02 queue_depth=19
-2026-12-21T14:02:22.001Z [INFO] auth-service: user logged out user_id=4812 session_duration_s=610
-2026-12-21T14:02:22.643Z [INFO] notification-dispatcher: webhook delivered event=export.ready target_id=wh_312
-2026-12-21T14:02:23.199Z [ERROR] api-gateway: upstream connection refused route=/v1/billing status=502
-2026-12-21T14:02:23.780Z [INFO] search-indexer: batch indexed count=310 shard=s04 took_ms=79
-2026-12-21T14:02:24.305Z [INFO] api-gateway: GET /v1/users/me status=200 duration_ms=16
-2026-12-21T14:02:24.890Z [WARN] billing-worker: retry scheduled invoice_id=INV-9043 attempt=1
-2026-12-21T14:02:25.412Z [INFO] auth-service: session created user_id=6120 ip=203.0.113.19 latency_ms=12
-2026-12-21T14:02:26.009Z [DEBUG] api-gateway: cache hit key=proj_list:4812 ttl_s=28
-2026-12-21T14:02:26.554Z [ERROR] notification-dispatcher: smtp delivery failed message_id=msg_8821 code=451
-2026-12-21T14:02:27.123Z [INFO] export-runner: job queued job_id=exp_5513 format=csv rows=14200
-2026-12-21T14:02:27.701Z [INFO] api-gateway: PUT /v1/projects/881 status=200 duration_ms=67
-2026-12-21T14:02:28.289Z [WARN] payment-sync: elevated latency gateway=stripe_us p95_ms=920
-2026-12-21T14:02:28.940Z [INFO] billing-worker: invoice settled invoice_id=INV-9040 amount_cents=12900
-2026-12-21T14:02:29.415Z [INFO] auth-service: token refreshed user_id=6120 ip=203.0.113.19 latency_ms=7
-2026-12-21T14:02:30.088Z [ERROR] search-indexer: failed to commit segment shard=s03 err=io_timeout
-2026-12-21T14:02:30.612Z [INFO] api-gateway: GET /v1/exports/exp_5512 status=200 duration_ms=25
-2026-12-21T14:02:31.190Z [INFO] notification-dispatcher: email queued template=receipt user_id=6120
-2026-12-21T14:02:31.775Z [WARN] export-runner: large payload warning job_id=exp_5514 estimated_mb=480
-2026-12-21T14:02:32.301Z [INFO] api-gateway: GET /v1/projects status=200 duration_ms=41
-2026-12-21T14:02:32.894Z [INFO] search-indexer: batch indexed count=95 shard=s01 took_ms=31
-2026-12-21T14:02:33.420Z [ERROR] auth-service: signature verification failed kid=k_2025_09
-2026-12-21T14:02:33.998Z [INFO] billing-worker: invoice settled invoice_id=INV-9041 amount_cents=4900
-2026-12-21T14:02:34.510Z [INFO] api-gateway: GET /v1/health status=200 duration_ms=19
-2026-12-21T14:02:35.102Z [WARN] api-gateway: rate limit approaching client_id=cli_77 usage=0.92
-2026-12-21T14:02:35.680Z [INFO] export-runner: job completed job_id=exp_5513 rows=14200 duration_ms=4578
+Dec 10 06:55:46 LabSZ sshd[24200]: Invalid user webmaster from 173.234.31.186
+Dec 10 06:55:48 LabSZ sshd[24200]: Failed password for invalid user webmaster from 173.234.31.186 port 38926 ssh2
+
+     
+Dec 10 07:02:47 LabSZ sshd[24203]: Connection closed by 212.47.254.145 [preauth]
+Dec 10 07:07:3
+LabSZ sshd[24206]: Invalid user test9 from 52.80.34.196
+Dek 10 07:07:38 LabSZ sshd[24206]: check pass; user unknown
+Dec 45 07:07:38 LabSZ sshd[24206]: check pass; user unknown
+Dec 10 29:99:99 LabSZ sshd[24206]: check pass; user unknown
+Dec 10 07:07:45 LabSZ sshd[]: Failed password for root from 52.80.34.196 port 36060 ssh2
+Dec 10 07:07:45 LabSZ sshd[abc]: Failed password for root from 52.80.34.196 port 36060 ssh2
+Dec 10 07:08:28 LabSZ sshd[24208]:
+Dec 10 07:08:28 sshd[24208]: Invalid user webmaster from 173.234.31.186
+@@@@ ???? ####
+Dec 10 07:08:28 LabSZ sshd[24208]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:09:12 LabSZ sshd[24209abc]: Invalid user admin from 192.168.1.10
+Dec 10 07:09:13 LabSZ sshd[24209]extra: Invalid user admin from 192.168.1.10
+Dec 10 07:09:14 LabSZ sshd[24209 Invalid user admin from 192.168.1.10
+Dec 10 07:09:15 LabSZ sshd[-24209]: Invalid user admin from 192.168.1.10
+Dec 10 07:09:16 LabSZ sshd[24.209]: Invalid user admin from 192.168.1.10
+Dec 10 07:09:17 LabSZ sshd[24209]: 
+Dec 10 07:09:18 LabSZ sshd[24209]:    Invalid user admin from 192.168.1.10
+Dec 10 07:09:19 LabSZ sshd[24209]: Invalid user admin from 192.168.1.10 extra metadata
+Dec 10 07:09:20 LabSZ sshd[24209]: Invalid user admin from 192.168.1.10 [preauth]
+Dec 10 07:09:21 LabSZ sshd[24209]: pam_unix(sshd:auth): check pass; user unknown
+Dec 10 07:09:22 LabSZ sshd[24209]: Connection closed by 192.168.1.10 [preauth]
+Dec 10 07:09:23 LabSZ sshd[24209]: Failed password for root from 192.168.1.10 port 36060 ssh2

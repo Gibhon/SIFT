@@ -1,0 +1,23 @@
+id,NAME,host id,neighbourhood group,instant_bookable,cancellation_policy,room type,Construction year,price,service fee,minimum nights,number of reviews,last review,reviews per month,availability 365
+1001254,Cozy Studio in Brooklyn,80014485718,Brooklyn,false,strict,Private room,2020,$966,$193,10,9,10/19/2021,0.21,286
+1002102,"Sunny loft, near the park",52335172823,Manhattan,false,moderate,Entire home/apt,2007,$142,$28,30,45,05/21/2022,0.38,228
+1002403,Quiet room,78829239556,Manhattan,true,flexible,Private room,2005,$620,$124,3,0,,,322
+1003689,Bright 2BR,92037596077,Queens,true,strict,Entire home/apt,2012,$204,,2,118,03/14/2023,1.10,120
+1004098,Garden apartment,45498551213,Bronx,false,moderate,Private room,2016,$85,$17,1,230,11/02/2019,2.45,365
+1004650,,61300456721,Staten Island,false,flexible,Shared room,2009,$55,$11,7,12,08/30/2018,0.15,0
+1005020,Penthouse view,18260215645,Manhattan,true,strict,Entire home/apt,2021,"$1,200",$240,5,3,01/09/2024,0.09,45
+1005412,Negative nights,24441203327,Brooklyn,false,moderate,Private room,2014,$150,$30,-5,20,06/12/2020,0.30,100
+1005781,Too available,33610239918,Queens,true,flexible,Private room,2011,$99,$20,2,8,09/25/2021,0.12,3677
+1006110,Future review,71829340011,Manhattan,false,strict,Entire home/apt,2018,$310,$62,3,5,06/16/2058,0.05,200
+1006344,Typo borough,60284129337,Manhatan,false,moderate,Private room,2008,$75,$15,2,14,04/11/2019,0.20,150
+1006700,Bad price,41905566772,Brooklyn,true,strict,Private room,2013,ninety,$18,2,30,07/08/2022,0.55,80
+1007012,Missing price,53201948821,Bronx,false,flexible,Private room,2010,,$25,2,2,12/01/2020,0.04,60
+1007355,Too few columns,62009138845,Queens,false,moderate
+
+1001254,Duplicate id,77123409552,Manhattan,true,strict,Private room,2006,$180,$36,4,22,02/17/2021,0.28,210
+1007890,Bad bool,38820174469,Brooklyn,maybe,moderate,Private room,2015,$130,$26,3,17,05/05/2022,0.31,95
+1008115,Extra column,29047731205,Queens,false,strict,Private room,2019,$110,$22,2,6,10/10/2023,0.14,140,oops
+abc123,Bad id,15509238764,Manhattan,true,flexible,Entire home/apt,2004,$260,$52,3,9,03/03/2021,0.11,77
+1008450,Impossible date,86021774539,Brooklyn,false,strict,Private room,2017,$95,$19,2,11,13/45/2022,0.17,180
+1008722,Year out of range,19483201657,Bronx,true,moderate,Private room,1850,$70,$14,1,4,06/06/2020,0.06,30
+1009030,Bad room type,64718203395,Queens,false,flexible,Treehouse,2012,$88,$18,2,7,08/08/2021,0.10,64
